@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "117321188724",
+    "project_id": "stutor26-d6ae0",
+    "storage_bucket": "stutor26-d6ae0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117321188724:android:3e030617ee6e13451a5821",
+        "android_client_info": {
+          "package_name": "com.app.stutor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "117321188724-44gvh7nl8v9bd5boodf7adqhq3ueo8rq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.stutor",
+            "certificate_hash": "7065521b1cdc5c8db641d9a5faca46606be0fcd5"
+          }
+        },
+        {
+          "client_id": "117321188724-p1f7d2sj5g3jj4qu03s90ego8b45l6o4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZIxQ9w45MAcDGSzPV5dZIKYd5Kwli7TU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "117321188724-p1f7d2sj5g3jj4qu03s90ego8b45l6o4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "117321188724-71975u0rrg1opq3rm4nvsc489mo8dmna.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.stutor"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117321188724:android:a005854b57d17b731a5821",
+        "android_client_info": {
+          "package_name": "space.manus.stutor.t160668236698880"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "117321188724-p1f7d2sj5g3jj4qu03s90ego8b45l6o4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZIxQ9w45MAcDGSzPV5dZIKYd5Kwli7TU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "117321188724-p1f7d2sj5g3jj4qu03s90ego8b45l6o4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "117321188724-71975u0rrg1opq3rm4nvsc489mo8dmna.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.stutor"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

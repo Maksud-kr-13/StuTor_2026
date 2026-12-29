@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#tira-chat-input {
+  scrollbar-width: none;
+}
+
+#tira-chat-input::-webkit-scrollbar {
+  display: none;
+}

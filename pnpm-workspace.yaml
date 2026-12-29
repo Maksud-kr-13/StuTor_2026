@@ -1,0 +1,12 @@
+packages:
+  - "."
+
+# Preserve the source's reviewed lifecycle allowance using pnpm 11 syntax.
+allowBuilds:
+  '@firebase/util': true
+  esbuild: true
+  protobufjs: true
+  unrs-resolver: true
+
+# Metro/NativeWind require transitive JSX runtime packages at the project root.
+nodeLinker: hoisted
