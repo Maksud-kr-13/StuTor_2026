@@ -1,125 +1,228 @@
-<div align="center">
-🎓 StuTor
-Your learning journey. Your tutor. Your progress.
-A student–tutor learning platform designed to bring discovery, communication, scheduling, and learning tools together in one mobile experience.
-![Download Android APK](https://img.shields.io/badge/⬇️%20DOWNLOAD-ANDROID%20APK-238636?style=for-the-badge&logo=android&logoColor=white)
-![Latest Release](https://img.shields.io/github/v/release/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-?label=Latest%20Release&color=blue)
-![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)
-![Built with Expo](https://img.shields.io/badge/Built%20with-Expo-000020?logo=expo)
-![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?logo=typescript&logoColor=white)
-⬇️ Get StuTor for Android · 📦 Explore the source code
+ <div align="center">
+
+# 🎓 StuTor
+
+### Your learning journey. Your tutor. Your progress.
+
+A student–tutor platform designed to make learning, communication, and study management easier.
+
+<br/>
+
+[![DOWNLOAD STUTOR APK](https://img.shields.io/badge/⬇_DOWNLOAD_STUTOR-ANDROID_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest)
+
+[![Latest Release](https://img.shields.io/github/v/release/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-?style=flat-square)](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest)
+[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/)
+[![Expo](https://img.shields.io/badge/Powered%20by-Expo-000020?style=flat-square&logo=expo)](https://expo.dev/)
+[![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
 </div>
+
 ---
-✨ About StuTor
-StuTor is an educational mobile application built to support the connection between students and tutors. It combines learning-related communication and everyday study-management tools in one place, helping learners and tutors stay connected and organised.
-This project was independently developed over approximately six and a half months.
-🚀 Features
-🤝 Student & Tutor Connections
-Student and tutor registration, sign-in, and role-based profiles.
-Unique StuTor IDs.
-Discover users and send, accept, decline, or cancel connection requests.
-💬 Communication
-One-to-one and group conversations.
-Text messages, reactions, voice messages, photos, videos, stickers, and GIFs.
-Shared-media browsing and offline caching of recent messages.
-📚 Learning & Study Tools
-Educational articles and readable article content.
-Save articles for later reading.
-Optional article translation.
-Homework tracking, tutor notes, and learner progress tools.
-🗓️ Organisation & Progress
-Scheduling and reminders.
-Gamification and learning engagement features.
-Tutor salary calculation tools.
-Sky Strike mini-game packaged for offline use in the native app.
-> Feature availability may depend on app configuration and connected services.
-📲 Download & Install
+
+## 📖 About the Project
+
+**StuTor** is a mobile platform built to bring students and tutors together in one connected learning environment.
+
+The application combines tutor discovery, communication, study organisation, learning resources, and progress-tracking tools to make everyday academic management more convenient.
+
+🚀 **Development:** Independently developed as a solo project over approximately six and a half months.
+
+## ✨ Key Features
+
+### 👨‍🎓 Student & Tutor Connection
+- Separate student and tutor registration.
+- Role-based user profiles.
+- Unique StuTor IDs.
+- Discover other users.
+- Send, accept, decline, and cancel connection requests.
+
+### 💬 Real-Time Communication
+- One-to-one and group conversations.
+- Text messaging and message reactions.
+- Voice messages.
+- Photo and video sharing.
+- Stickers and GIF support.
+- Shared-media browsing.
+- Offline recent-message caching.
+
+### 📚 Learning & Education
+- Educational articles and reading resources.
+- Save articles for later.
+- Readable article content.
+- Optional translation support.
+
+### 📅 Study Management
+- Schedule management and reminders.
+- Homework tracking.
+- Tutor notes.
+- Learner progress monitoring.
+- Gamification features.
+- Tutor salary calculation.
+
+### 🎮 Entertainment
+- Integrated Sky Strike mini-game.
+- Packaged for offline use within the application.
+
+---
+
+## 📲 Download StuTor
+
 <div align="center">
-Ready to get started with StuTor?
-![Download the latest APK](https://img.shields.io/badge/GET%20STUTOR-DOWNLOAD%20APK-238636?style=for-the-badge&logo=android&logoColor=white)
-Download the latest Android APK from GitHub Releases.
+
+### Ready to experience StuTor?
+
+[![GET THE ANDROID APP](https://img.shields.io/badge/⬇_GET_STUTOR-Download_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest)
+
+**Latest release: StuTor 1.0.3.5**
+
+[View All Releases](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases)
+
 </div>
-Open the latest StuTor release.
-Under Assets, select the `.apk` file (for example, `StuTor-1.0.3.5.apk`).
-Wait for the download to finish on your Android device.
-Open the downloaded APK. If Android asks, allow installation from that source.
-Follow the on-screen instructions to install StuTor.
-Note: Android may display a security warning when installing an app outside the Play Store. Only install APKs you trust and have downloaded from this project's official release page.
-🧰 Tech Stack
-Area	Technologies
-Mobile application	Expo, React Native, Expo Router
-Language	TypeScript
-Styling	NativeWind
-Authentication & data	Firebase, Firestore, Realtime Database
-Backend services	Node.js, Express, tRPC
-Cloud services	Cloudflare Workers and R2-related integrations
-Database tooling	Drizzle ORM, MySQL driver
-Notifications	Expo Notifications
-Testing	Vitest
-Dependency versions are recorded in `package.json` and `pnpm-lock.yaml`.
-💻 Run the Project Locally
-Prerequisites
-Node.js 22 or newer
-pnpm (the project specifies pnpm 11)
-Git
-Required Firebase and other service configuration for features that depend on external services
-Setup
-Clone the repository:
+
+**Installation instructions:**
+1. Open the latest release using the download button.
+2. Find `StuTor-1.0.3.5.apk` under **Assets**.
+3. Download the APK to your Android device.
+4. Open the downloaded file and follow Android's installation instructions.
+
+> ⚠️ Android may ask permission to install applications from your browser or file manager. Only install APK files from sources you trust.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Mobile Development | React Native, Expo SDK |
+| Navigation | Expo Router |
+| Programming Language | TypeScript |
+| UI & Styling | NativeWind |
+| Authentication & Database | Firebase |
+| Backend | Node.js, Express, tRPC |
+| Database Tools | Drizzle ORM, MySQL |
+| Cloud Infrastructure | Cloudflare Workers, R2 |
+| Testing | Vitest |
+| Package Manager | pnpm |
+
+---
+
+## 🚀 Getting Started
+
+Want to explore the source code or run StuTor locally? Follow these steps.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js 22 or later
+- pnpm 11
+- Git
+
+### 1. Clone the repository
+
 ```bash
 git clone https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-.git
+```
+
+### 2. Enter the project directory
+
+```bash
 cd StuTor_-_Student-Tutor-Platform-
 ```
-Enable Corepack and install dependencies:
+
+### 3. Enable Corepack
+
 ```bash
 corepack enable
+```
+
+### 4. Install dependencies
+
+```bash
 pnpm install --frozen-lockfile
 ```
-Run checks and tests:
+
+### 5. Run project checks
+
 ```bash
 pnpm check
+```
+
+### 6. Run tests
+
+```bash
 pnpm test
 ```
-Start the development environment:
+
+### 7. Start development
+
 ```bash
 pnpm dev
 ```
-See `ENVIRONMENT_SETUP.md`, `LOCAL_BUILD.md`, and `START_HERE.md` for additional project-specific guidance. Some app functionality requires correctly configured external services and credentials.
-🗂️ Repository Structure
+
+> **Note:** Some application features require external service configuration, including Firebase, Cloudflare, and database credentials. Configure the required environment variables before running those features.
+
+---
+
+## 📂 Project Structure
+
+A simplified overview of the repository:
+
 ```text
 StuTor/
-├── app/           # App screens and navigation routes
-├── assets/        # Images, sounds, and game assets
-├── cloudflare/    # Cloudflare-related project files
-├── components/    # Reusable UI and feature components
-├── constants/     # Shared constants
-├── docs/          # Project documentation
-├── drizzle/       # Database schema and migrations
-├── hooks/         # Reusable React hooks
-├── lib/           # Shared libraries and utilities
-├── public/        # Public web assets
-├── scripts/       # Development and maintenance scripts
-├── server/        # Backend server code
-├── shared/        # Shared application modules
-├── tests/         # Automated tests
-├── worker/        # Worker source code
-├── app.config.ts  # Expo app configuration
-├── package.json   # Project scripts and dependencies
-└── pnpm-lock.yaml # Locked dependency versions
+│
+├── app/              # Application screens and navigation
+├── assets/           # Images, fonts, and static assets
+├── cloudflare/       # Cloudflare configuration
+├── components/       # Reusable UI components
+├── constants/        # Shared constants
+├── docs/             # Documentation
+├── drizzle/          # Database schema and migrations
+├── hooks/            # Custom React hooks
+├── lib/              # Shared libraries and utilities
+├── public/           # Public assets
+├── scripts/          # Development scripts
+├── server/           # Backend services
+├── shared/           # Shared types and logic
+├── tests/            # Test files
+└── worker/           # Worker-related code
 ```
-🔐 Security & Configuration
-Do not commit `.env` files, passwords, private keys, service-account files, or production secrets.
-Configure Firebase, Cloudflare, and other service credentials through the appropriate secure environment or service settings.
-Review security rules and service permissions before deploying or using a production environment.
-The repository contains configuration and integration code; access to external services may require credentials that are not included here.
-🧪 Project Status & Release Notes
-The source code in this repository represents the committed project snapshot. The downloadable Android APK is provided separately through GitHub Releases so that the large binary does not need to be stored in the Git source history.
-Native-device behaviour, third-party service connectivity, and compatibility should be tested on the target devices and deployment environment. Check the release notes for the version-specific information.
-🙌 Acknowledgements
-Thank you for taking the time to explore StuTor. Feedback, bug reports, and thoughtful suggestions are welcome through the repository's GitHub Issues.
-📄 License
-No separate open-source license is currently included in this project snapshot. Unless a license is added, the source code is provided for viewing and reference; reuse and redistribution are not automatically granted.
+
 ---
+
+## 🔒 Security & Configuration
+
+Security is important when working with applications that use external services.
+
+- Never upload passwords, API keys, tokens, or private credentials.
+- Keep sensitive environment files out of GitHub.
+- Configure your own external service credentials when running the project.
+- Do not expose private database or cloud configuration.
+
+---
+
+## 📌 Project Status
+
+StuTor is an ongoing development project. Features, functionality, and implementation details may evolve over time.
+
+For the latest available Android build, visit the [GitHub Releases](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases) section.
+
+---
+
+## 🙌 Acknowledgements
+
+Built with 💙 and dedication to make student–tutor communication and learning management more convenient.
+
+Thank you to everyone who takes the time to explore, test, and share feedback about StuTor.
+
+---
+
 <div align="center">
-Made with 💙 for better learning and stronger student–tutor connections.
-⬆ Back to top · Download APK
+
+### 🎓 StuTor
+
+**Better communication. Smarter learning. Stronger connections.**
+
+[⬇ Download Android APK](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest) · [Explore Repository](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-)
+
 </div>
