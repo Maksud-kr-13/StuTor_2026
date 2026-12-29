@@ -1,0 +1,38 @@
+name = "stutor-chat-worker"
+main = "../cloudflare/stutor-chat-worker.js"
+compatibility_date = "2026-09-14"
+account_id = "079675a4dde78d95484e1d2c464278c0"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+# Keep the existing FIREBASE_WEB_API_KEY configured in Cloudflare; do not replace it from this file.
+FIREBASE_PROJECT_ID = "stutor26-d6ae0"
+FIREBASE_WEB_API_KEY = "AIzaSyBKuELzcLuqahWfhFwmhz-b8HB6UTYDE3o"
+
+[[d1_databases]]
+binding = "CHAT_DB"
+database_name = "stutor-chat"
+database_id = "98fb200e-84f9-4a37-9a34-390b401eef0d"
+
+[[durable_objects.bindings]]
+name = "CHAT_ROOMS"
+class_name = "InboxEventsRoomDurableObject"
+
+[[durable_objects.bindings]]
+name = "GROUP_PRESENCE"
+class_name = "GroupPresenceDurableObject"
+
+[[migrations]]
+tag = "stutor-realtime-v2-20261030"
+new_sqlite_classes = ["InboxEventsRoomDurableObject", "GroupPresenceDurableObject"]
+
+# This is a prepared candidate migration, not a verified production migration history.
+# Confirm the live history and append/reconcile all already-applied entries before deployment.
+# The Worker uses additive CREATE TABLE IF NOT EXISTS schema checks at runtime.
+# The verified production database currently has zero tables; the first
+# authenticated request creates the required schema without dropping data.
+# Preserve this database ID and all existing Firebase settings during rollout.
+# Deploy only after reviewing WAF/IP access rules:
+# npx wrangler deploy --config chat-wrangler.toml

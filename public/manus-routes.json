@@ -1,0 +1,196 @@
+{
+  "routes": [
+    {
+      "path": "/articles",
+      "title": "Articles"
+    },
+    {
+      "path": "/discover",
+      "title": "Discover"
+    },
+    {
+      "path": "/gamification",
+      "title": "Gamification"
+    },
+    {
+      "path": "/",
+      "title": "Home"
+    },
+    {
+      "path": "/messages",
+      "title": "Messages"
+    },
+    {
+      "path": "/profile",
+      "title": "Profile"
+    },
+    {
+      "path": "/schedule",
+      "title": "Schedule"
+    },
+    {
+      "path": "/auth/account-exists",
+      "title": "Auth \u00b7 Account Exists"
+    },
+    {
+      "path": "/auth/forgot-password",
+      "title": "Forgot password"
+    },
+    {
+      "path": "/auth/register-wizard",
+      "title": "Registration"
+    },
+    {
+      "path": "/auth/verification-pending",
+      "title": "Auth \u00b7 Verification Pending"
+    },
+    {
+      "path": "/auth/verified",
+      "title": "Verified account"
+    },
+    {
+      "path": "/blocked-accounts",
+      "title": "Blocked Accounts"
+    },
+    {
+      "path": "/bounce-breaker",
+      "title": "Bounce Breaker"
+    },
+    {
+      "path": "/calendar",
+      "title": "Calendar"
+    },
+    {
+      "path": "/canvas-picker",
+      "title": "Canvas picker"
+    },
+    {
+      "path": "/change-password",
+      "title": "Change password"
+    },
+    {
+      "path": "/change-phone",
+      "title": "Change phone"
+    },
+    {
+      "path": "/chat/:id",
+      "title": "Chat"
+    },
+    {
+      "path": "/chat-info/:id",
+      "title": "Chat info"
+    },
+    {
+      "path": "/connect/:id",
+      "title": "Connect"
+    },
+    {
+      "path": "/contact/:id",
+      "title": "Contact"
+    },
+    {
+      "path": "/dev/theme-lab",
+      "title": "Theme lab"
+    },
+    {
+      "path": "/focus-clock",
+      "title": "Focus clock"
+    },
+    {
+      "path": "/game-requests",
+      "title": "Game Requests"
+    },
+    {
+      "path": "/game",
+      "title": "Daily game"
+    },
+    {
+      "path": "/group/:id",
+      "title": "Group chat"
+    },
+    {
+      "path": "/group/join",
+      "title": "Join group"
+    },
+    {
+      "path": "/learner-game-activity",
+      "title": "Learner Game Activity"
+    },
+    {
+      "path": "/manual",
+      "title": "Manual"
+    },
+    {
+      "path": "/monthly-calculation",
+      "title": "Tutor Finances"
+    },
+    {
+      "path": "/note-editor",
+      "title": "Note editor"
+    },
+    {
+      "path": "/notes",
+      "title": "Smart Notes"
+    },
+    {
+      "path": "/oauth/callback",
+      "title": "OAuth callback"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy"
+    },
+    {
+      "path": "/redeem",
+      "title": "Redeem code"
+    },
+    {
+      "path": "/scan",
+      "title": "Scan"
+    },
+    {
+      "path": "/secret-drive",
+      "title": "Secret Drive"
+    },
+    {
+      "path": "/settings",
+      "title": "Settings"
+    },
+    {
+      "path": "/skybreak",
+      "title": "Skybreak"
+    },
+    {
+      "path": "/student-diary",
+      "title": "Student diary"
+    },
+    {
+      "path": "/teacher-note",
+      "title": "Teacher note"
+    },
+    {
+      "path": "/tira",
+      "title": "TIRA AI companion"
+    },
+    {
+      "path": "/tutor-homework-students",
+      "title": "Manage homework students"
+    },
+    {
+      "path": "/tutor-homework",
+      "title": "Homework tracking"
+    },
+    {
+      "path": "/tutor-notes",
+      "title": "Tutor Notes"
+    },
+    {
+      "path": "/welcome",
+      "title": "Welcome"
+    },
+    {
+      "path": "/word-treasure",
+      "title": "Word Treasure"
+    }
+  ]
+}

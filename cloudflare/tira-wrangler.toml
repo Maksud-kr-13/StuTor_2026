@@ -1,0 +1,16 @@
+name = "stutor-tira-worker"
+main = "tira-worker.js"
+compatibility_date = "2026-09-14"
+account_id = "079675a4dde78d95484e1d2c464278c0"
+
+[vars]
+FIREBASE_WEB_API_KEY = "AIzaSyBKuELzcLuqahWfhFwmhz-b8HB6UTYDE3o"
+
+# Set TIRA_REDEEM_CODES as a Worker secret containing the private code-to-bonus mapping.
+# Codes are hashed before storage, claimed once per account, and their bonus chats never reset.
+# Set GEMINI_API_KEY, GROQ_API_KEY, and OPENROUTER_API_KEY as Worker secrets; never store them in this file.
+
+[[d1_databases]]
+binding = "CHAT_DB"
+database_name = "stutor-chat-db"
+database_id = "98fb200e-84f9-4a37-9a34-390b401eef0d"
