@@ -48,6 +48,20 @@ Keep learning beyond the classroom. Article Corner brings international news and
 
 Read summaries, open the original publisher’s page and save articles for later.
 
+## 🤖 Meet TIRA, your study assistant
+
+TIRA is the AI study companion inside StuTor. It is designed to help you learn, not just hand you answers.
+
+| Mode | How it helps |
+|:-:|---|
+| 💬 Standard | Ask everyday study questions |
+| 💡 Explain | Break down a difficult topic with examples |
+| ❓ Quiz | Test yourself and get hints |
+| 🗓️ Plan | Turn your goals into manageable study steps |
+| 🌱 Advice | Think through what to do next |
+
+You get **30 chats a day**, refreshed at midnight Bangladesh time. TIRA needs an internet connection. AI can make mistakes, so check important answers.
+
 ## 🚀 Features
 
 | Area | What is included |
