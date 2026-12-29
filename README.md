@@ -8,9 +8,9 @@ A student–tutor platform designed to make learning, communication, and study m
 
 <br/>
 
-[![DOWNLOAD STUTOR APK](https://img.shields.io/badge/⬇_DOWNLOAD_STUTOR-ANDROID_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest)
+[![DOWNLOAD STUTOR APK](https://img.shields.io/badge/⬇_DOWNLOAD_STUTOR-ANDROID_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
 
-[![Latest Release](https://img.shields.io/github/v/release/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-?style=flat-square)](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.0.3.5-blue?style=flat-square)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
 [![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/)
 [![Expo](https://img.shields.io/badge/Powered%20by-Expo-000020?style=flat-square&logo=expo)](https://expo.dev/)
 [![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -19,11 +19,11 @@ A student–tutor platform designed to make learning, communication, and study m
 
 ---
 
-## 📖 About the Project
+## 📖 About StuTor
 
 **StuTor** is a mobile platform built to bring students and tutors together in one connected learning environment.
 
-The application combines tutor discovery, communication, study organisation, learning resources, and progress-tracking tools to make everyday academic management more convenient.
+It combines tutor discovery, communication, study organisation, educational resources, and progress-tracking tools to make everyday academic management more convenient.
 
 🚀 **Development:** Independently developed as a solo project over approximately six and a half months.
 
@@ -36,7 +36,7 @@ The application combines tutor discovery, communication, study organisation, lea
 - Discover other users.
 - Send, accept, decline, and cancel connection requests.
 
-### 💬 Real-Time Communication
+### 💬 Communication
 - One-to-one and group conversations.
 - Text messaging and message reactions.
 - Voice messages.
@@ -71,19 +71,21 @@ The application combines tutor discovery, communication, study organisation, lea
 
 ### Ready to experience StuTor?
 
-[![GET THE ANDROID APP](https://img.shields.io/badge/⬇_GET_STUTOR-Download_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest)
+[![GET STUTOR FOR ANDROID](https://img.shields.io/badge/⬇_GET_STUTOR-Download_Android_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
 
-**Latest release: StuTor 1.0.3.5**
+**Version: v1.0.3.5**
 
-[View All Releases](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases)
+[View Release & Download APK](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
 
 </div>
 
-**Installation instructions:**
-1. Open the latest release using the download button.
-2. Find `StuTor-1.0.3.5.apk` under **Assets**.
-3. Download the APK to your Android device.
-4. Open the downloaded file and follow Android's installation instructions.
+### Installation instructions
+
+1. Click the download button above.
+2. Scroll down to the **Assets** section.
+3. Download `StuTor-1.0.3.5.apk`.
+4. Open the downloaded file on your Android device.
+5. Follow Android's installation instructions.
 
 > ⚠️ Android may ask permission to install applications from your browser or file manager. Only install APK files from sources you trust.
 
@@ -121,13 +123,13 @@ Make sure you have installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-.git
+git clone https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-.git
 ```
 
 ### 2. Enter the project directory
 
 ```bash
-cd StuTor_-_Student-Tutor-Platform-
+cd StuTor-_-Student-Tutor-Platform-
 ```
 
 ### 3. Enable Corepack
@@ -205,7 +207,7 @@ Security is important when working with applications that use external services.
 
 StuTor is an ongoing development project. Features, functionality, and implementation details may evolve over time.
 
-For the latest available Android build, visit the [GitHub Releases](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases) section.
+For the latest available Android build, visit the [GitHub Releases](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases) section.
 
 ---
 
@@ -223,6 +225,8 @@ Thank you to everyone who takes the time to explore, test, and share feedback ab
 
 **Better communication. Smarter learning. Stronger connections.**
 
-[⬇ Download Android APK](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-/releases/latest) · [Explore Repository](https://github.com/Maksud-kr-13/StuTor_-_Student-Tutor-Platform-)
+[⬇ Download Android APK](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
+
+[Explore Repository](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-)
 
 </div>
