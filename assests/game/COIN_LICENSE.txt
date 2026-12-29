@@ -1,0 +1,3 @@
+Traffic Raider coin texture adapted from the OpenGameArt.org asset “Spinning coin anim”.
+Source image discovered via OpenGameArt image search and cropped to the first 128x128 frame.
+Source: https://opengameart.org/
