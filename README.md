@@ -1,232 +1,156 @@
- <div align="center">
-
-# 🎓 StuTor
-
-### Your learning journey. Your tutor. Your progress.
-
-A student–tutor platform designed to make learning, communication, and study management easier.
-
-<br/>
-
-[![DOWNLOAD STUTOR APK](https://img.shields.io/badge/⬇_DOWNLOAD_STUTOR-ANDROID_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
-
-[![Release](https://img.shields.io/badge/Release-v1.0.3.5-blue?style=flat-square)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
-[![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)](https://www.android.com/)
-[![Expo](https://img.shields.io/badge/Powered%20by-Expo-000020?style=flat-square&logo=expo)](https://expo.dev/)
-[![TypeScript](https://img.shields.io/badge/Language-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-
-</div>
-
----
-
-## 📖 About StuTor
-
-**StuTor** is a mobile platform built to bring students and tutors together in one connected learning environment.
-
-It combines tutor discovery, communication, study organisation, educational resources, and progress-tracking tools to make everyday academic management more convenient.
-
-🚀 **Development:** Independently developed as a solo project over approximately six and a half months.
-
-## ✨ Key Features
-
-### 👨‍🎓 Student & Tutor Connection
-- Separate student and tutor registration.
-- Role-based user profiles.
-- Unique StuTor IDs.
-- Discover other users.
-- Send, accept, decline, and cancel connection requests.
-
-### 💬 Communication
-- One-to-one and group conversations.
-- Text messaging and message reactions.
-- Voice messages.
-- Photo and video sharing.
-- Stickers and GIF support.
-- Shared-media browsing.
-- Offline recent-message caching.
-
-### 📚 Learning & Education
-- Educational articles and reading resources.
-- Save articles for later.
-- Readable article content.
-- Optional translation support.
-
-### 📅 Study Management
-- Schedule management and reminders.
-- Homework tracking.
-- Tutor notes.
-- Learner progress monitoring.
-- Gamification features.
-- Tutor salary calculation.
-
-### 🎮 Entertainment
-- Integrated Sky Strike mini-game.
-- Packaged for offline use within the application.
-
----
-
-## 📲 Download StuTor
-
 <div align="center">
 
-### Ready to experience StuTor?
+<img src="docs/readme/banner.svg" alt="StuTor: students and tutors, learning together" width="100%">
 
-[![GET STUTOR FOR ANDROID](https://img.shields.io/badge/⬇_GET_STUTOR-Download_Android_APK-238636?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
+<br><br>
 
-**Version: v1.0.3.5**
+<a href="https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/download/v1.0.3.5/StuTor-1.0.3.5.apk"><img src="docs/readme/download-button.svg" alt="Download the StuTor Android APK" width="420"></a>
 
-[View Release & Download APK](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
+[Release notes and all files](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
+
+[![Release](https://img.shields.io/badge/release-v1.0.3.5-blue?style=flat-square)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
+[![Downloads](https://img.shields.io/github/downloads/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/total?style=flat-square&color=238636)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases)
+[![Stars](https://img.shields.io/github/stars/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-?style=flat-square)](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/stargazers)
+![Android](https://img.shields.io/badge/platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+[**Features**](#-features) · [**Install**](#-install-in-three-steps) · [**Tech stack**](#️-built-with) · [**Run it**](#-run-from-source) · [**Developer**](#-about-the-developer)
 
 </div>
 
-### Installation instructions
-
-1. Click the download button above.
-2. Scroll down to the **Assets** section.
-3. Download `StuTor-1.0.3.5.apk`.
-4. Open the downloaded file on your Android device.
-5. Follow Android's installation instructions.
-
-> ⚠️ Android may ask permission to install applications from your browser or file manager. Only install APK files from sources you trust.
-
 ---
 
-## 🛠️ Technology Stack
+## 👋 Why StuTor?
 
-| Category | Technologies |
+Tuition usually gets scattered: messages in one app, routines in another, homework on paper and payments in your head. **StuTor puts them in one place** for students and tutors.
+
+## ✨ Features
+
+| 🤝 Connect | 💬 Chat |
 |---|---|
-| Mobile Development | React Native, Expo SDK |
-| Navigation | Expo Router |
-| Programming Language | TypeScript |
-| UI & Styling | NativeWind |
-| Authentication & Database | Firebase |
-| Backend | Node.js, Express, tRPC |
-| Database Tools | Drizzle ORM, MySQL |
-| Cloud Infrastructure | Cloudflare Workers, R2 |
-| Testing | Vitest |
-| Package Manager | pnpm |
+| Student and tutor profiles, unique StuTor IDs, QR invites and connection requests | One-to-one and group chat, voice messages, photos, videos, stickers, GIFs and reactions |
 
----
+| 📅 Organise | 🤖 Learn |
+|---|---|
+| Shared routines, reminders, homework, student diary and tutor salary calculation | **TIRA** study assistant, educational articles, saved reading and optional translation |
 
-## 🚀 Getting Started
+| 🎯 Focus | 🎮 Play |
+|---|---|
+| Focus Clock, Smart Notes with rich text and drawing, and study streaks | Sudoku, Word Match, Word Trail, Dot Matching, badges and an offline Sky Strike mini-game |
 
-Want to explore the source code or run StuTor locally? Follow these steps.
+<details>
+<summary><b>🧑‍🎓 What a student can do</b></summary>
+<br>
 
-### Prerequisites
+Find a tutor, send a request, chat, check assigned homework, mark it complete, write a reflection and keep a study streak going.
+</details>
 
-Make sure you have installed:
+<details>
+<summary><b>🧑‍🏫 What a tutor can do</b></summary>
+<br>
 
-- Node.js 22 or later
-- pnpm 11
-- Git
+Approve students, assign homework with due dates, share routines, follow progress and track monthly payments.
+</details>
 
-### 1. Clone the repository
+<details>
+<summary><b>🥚 Psst... there's a secret</b></summary>
+<br>
+
+StuTor hides an Easter egg. Keep exploring.
+</details>
+
+<!-- Add screenshots: put PNG files in docs/readme/, then remove these comment markers.
+## 📱 Screenshots
+<p align="center">
+<img src="docs/readme/home.png" width="23%"> <img src="docs/readme/chat.png" width="23%"> <img src="docs/readme/schedule.png" width="23%"> <img src="docs/readme/tira.png" width="23%">
+</p>
+-->
+
+## 📲 Install in three steps
+
+<table>
+<tr>
+<td>
+
+1. **[Download StuTor-1.0.3.5.apk](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/download/v1.0.3.5/StuTor-1.0.3.5.apk)**
+2. Open the file on your Android phone.
+3. Allow installation if asked, then tap **Install**.
+
+Reading on a computer? Scan the code with your phone.
+
+</td>
+<td align="center"><img src="docs/readme/download-qr.png" alt="QR code to download the APK" width="180"></td>
+</tr>
+</table>
+
+> [!NOTE]
+> Android warns about apps installed outside the Play Store. Only download StuTor from this repository.
+
+<details>
+<summary>Verify your download (SHA-256)</summary>
+
+```text
+7bf064abbfd592a96cf0eecd7cc8033a50dc1afbff9ec316c310096c4e048684
+```
+</details>
+
+## 🛠️ Built with
+
+| Area | Technology |
+|---|---|
+| App | React Native 0.88, Expo SDK 58, Expo Router |
+| Language and UI | TypeScript, NativeWind |
+| Auth and data | Firebase |
+| Backend | Node.js, Express, tRPC, Drizzle ORM, MySQL |
+| Cloud | Cloudflare Workers, R2 |
+| Testing and packages | Vitest, pnpm |
+
+## 🚀 Run from source
+
+You need **Node.js 22+**, **pnpm 11** and **Git**.
 
 ```bash
 git clone https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-.git
-```
-
-### 2. Enter the project directory
-
-```bash
 cd StuTor-_-Student-Tutor-Platform-
-```
-
-### 3. Enable Corepack
-
-```bash
 corepack enable
-```
-
-### 4. Install dependencies
-
-```bash
 pnpm install --frozen-lockfile
+pnpm check   # type check
+pnpm test    # tests
+pnpm dev     # start server and app
 ```
 
-### 5. Run project checks
+Some features need your own Firebase, Cloudflare and database configuration. See [ENVIRONMENT_SETUP.md](ENVIRONMENT_SETUP.md). Never commit private keys or `.env` files.
 
-```bash
-pnpm check
-```
-
-### 6. Run tests
-
-```bash
-pnpm test
-```
-
-### 7. Start development
-
-```bash
-pnpm dev
-```
-
-> **Note:** Some application features require external service configuration, including Firebase, Cloudflare, and database credentials. Configure the required environment variables before running those features.
-
----
-
-## 📂 Project Structure
-
-A simplified overview of the repository:
+<details>
+<summary><b>📂 Project structure</b></summary>
 
 ```text
-StuTor/
-│
-├── app/              # Application screens and navigation
-├── assets/           # Images, fonts, and static assets
-├── cloudflare/       # Cloudflare configuration
-├── components/       # Reusable UI components
-├── constants/        # Shared constants
-├── docs/             # Documentation
-├── drizzle/          # Database schema and migrations
-├── hooks/            # Custom React hooks
-├── lib/              # Shared libraries and utilities
-├── public/           # Public assets
-├── scripts/          # Development scripts
-├── server/           # Backend services
-├── shared/           # Shared types and logic
-├── tests/            # Test files
-└── worker/           # Worker-related code
+app/          screens and navigation
+components/   reusable UI
+lib/          app logic
+server/       backend services
+cloudflare/   Cloudflare Workers
+drizzle/      database schema
+assets/       images, sounds, game files
+tests/        test files
 ```
+</details>
 
----
+## 👨‍💻 About the developer
 
-## 🔒 Security & Configuration
+I'm a **Software Engineering student at Daffodil International University**, and StuTor is **my very first app**. I built it solo over about six and a half months.
 
-Security is important when working with applications that use external services.
+## 💙 Support the project
 
-- Never upload passwords, API keys, tokens, or private credentials.
-- Keep sensitive environment files out of GitHub.
-- Configure your own external service credentials when running the project.
-- Do not expose private database or cloud configuration.
+- ⭐ **[Star this repository](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-)** to help others find it.
+- 🐞 **[Report a bug or suggest a feature](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/issues/new)**. Feedback on my first app means a lot.
 
----
-
-## 📌 Project Status
-
-StuTor is an ongoing development project. Features, functionality, and implementation details may evolve over time.
-
-For the latest available Android build, visit the [GitHub Releases](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases) section.
-
----
-
-## 🙌 Acknowledgements
-
-Built with 💙 and dedication to make student–tutor communication and learning management more convenient.
-
-Thank you to everyone who takes the time to explore, test, and share feedback about StuTor.
-
----
+StuTor is still in development, so features may change.
 
 <div align="center">
 
-### 🎓 StuTor
+<a href="https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/download/v1.0.3.5/StuTor-1.0.3.5.apk"><img src="docs/readme/download-button.svg" alt="Download StuTor" width="320"></a>
 
-**Better communication. Smarter learning. Stronger connections.**
-
-[⬇ Download Android APK](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-/releases/tag/v1.0.3.5)
-
-[Explore Repository](https://github.com/Maksud-kr-13/StuTor-_-Student-Tutor-Platform-)
+**Made with 💙 in Bangladesh**
 
 </div>
